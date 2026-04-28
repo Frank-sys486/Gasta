@@ -1,0 +1,29 @@
+transaction_id,transaction_date,description,category,department,transaction_amount
+GBD-3001,2026-04-01,Team breakfast for audit prep,Food,Finance,780
+GBD-3002,2026-04-01,Taxi reimbursement to bank,Transpo,Finance,340
+GBD-3003,2026-04-02,Printer paper restock,Office,Finance,560
+GBD-3004,2026-04-02,Internet service allocation,Utilities,Finance,1450
+GBD-3005,2026-04-03,Coffee supplies for meeting room,Food,Finance,420
+GBD-3006,2026-04-03,Ride-share to supplier visit,Transpo,Finance,510
+GBD-3007,2026-04-04,Cloud backup renewal,Software,Finance,2100
+GBD-3008,2026-04-04,Document folders and labels,Office,Finance,390
+GBD-3009,2026-04-05,Employee lunch reimbursement,Food,Finance,930
+GBD-3010,2026-04-05,Shuttle reimbursement,Transpo,Finance,280
+GBD-3011,2026-04-06,Electricity allocation,Utilities,Finance,1880
+GBD-3012,2026-04-06,USB drives and adapters,Office,Finance,670
+GBD-3013,2026-04-07,Spreadsheet plugin license,Software,Finance,1650
+GBD-3014,2026-04-07,Snacks for month-end closing,Food,Finance,610
+GBD-3015,2026-04-08,Parking reimbursement,Transpo,Finance,260
+GBD-3016,2026-04-08,Air-conditioning maintenance share,Utilities,Finance,1240
+GBD-3017,2026-04-09,External drive purchase,Office,Finance,980
+GBD-3018,2026-04-09,Meal allowance for overtime,Food,Finance,860
+GBD-3019,2026-04-10,Bus fare reimbursement,Transpo,Finance,190
+GBD-3020,2026-04-10,Analytics dashboard subscription,Software,Finance,2400
+GBD-3021,2026-04-11,Water service allocation,Utilities,Finance,720
+GBD-3022,2026-04-11,Whiteboard markers and pens,Office,Finance,310
+GBD-3023,2026-04-12,Courier fee for signed documents,Other,Finance,450
+GBD-3024,2026-04-12,Client lunch discussion,Food,Finance,1180
+GBD-3025,2026-04-13,Airport taxi reimbursement,Transpo,Finance,890
+GBD-3026,2026-04-13,Unexpected laptop charger purchase,Other,Finance,760
+GBD-3027,2026-04-14,Document scanning service,Other,Finance,540
+GBD-3028,2026-04-14,Password manager renewal,Software,Finance,1320

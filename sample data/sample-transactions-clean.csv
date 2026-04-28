@@ -1,0 +1,11 @@
+transaction_id,transaction_date,description,category,department,transaction_amount
+TXN-1001,2026-04-01,Team lunch reimbursement,Food,Finance,1850
+TXN-1002,2026-04-02,Taxi fare to supplier visit,Transpo,Finance,1920
+TXN-1003,2026-04-03,Utility reimbursement,Utilities,Finance,1885
+TXN-1004,2026-04-04,Cloud subscription,Other,Finance,1940
+TXN-1005,2026-04-05,Petty cash snacks,Food,Finance,1905
+TXN-1006,2026-04-06,Shuttle reimbursement,Transpo,Finance,1875
+TXN-1007,2026-04-07,Printer paper and pens,Office,Finance,1910
+TXN-1008,2026-04-08,Mobile data allowance,Other,Finance,1950
+TXN-1009,2026-04-09,Travel liquidation bus fare,Transpo,Finance,1890
+TXN-1010,2026-04-10,Meeting refreshments,Food,Finance,1930

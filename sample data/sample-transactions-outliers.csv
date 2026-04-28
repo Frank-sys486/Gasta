@@ -1,0 +1,13 @@
+transaction_id,transaction_date,description,category,department,transaction_amount
+TXN-2001,2026-04-01,Team lunch reimbursement,Food,Finance,1850
+TXN-2002,2026-04-02,Taxi fare to supplier visit,Transpo,Finance,1920
+TXN-2003,2026-04-03,Utility reimbursement,Utilities,Finance,1885
+TXN-2004,2026-04-04,Cloud subscription,Other,Finance,1940
+TXN-2005,2026-04-05,Executive dinner event,Food,Finance,7250
+TXN-2006,2026-04-06,Printer service,Office,Finance,1905
+TXN-2007,2026-04-07,Archive materials,Office,Finance,1875
+TXN-2008,2026-04-08,Mobile data allowance,Other,Finance,1910
+TXN-2009,2026-04-09,Duplicate airfare reimbursement,Transpo,Finance,8430
+TXN-2010,2026-04-10,Travel liquidation,Transpo,Finance,1890
+TXN-2011,2026-04-11,Monthly filing supplies,Office,Finance,1930
+TXN-2012,2026-04-12,Unexpected one-time vendor charge,Other,Finance,9100
